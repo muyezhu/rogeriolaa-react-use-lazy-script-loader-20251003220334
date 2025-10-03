@@ -1,0 +1,30 @@
+{
+  "name": "@n0n3br/reac-use-lazy-script-loader",
+  "version": "0.1.0",
+  "description": "A React hook for loading external scripts lazily with shared state management.",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "react",
+    "hook",
+    "script",
+    "loader",
+    "lazy"
+  ],
+  "author": "@n0n3br",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.39",
+    "typescript": "^5.4.5"
+  }
+}
