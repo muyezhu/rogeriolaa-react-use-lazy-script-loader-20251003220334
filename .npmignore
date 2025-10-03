@@ -1,0 +1,36 @@
+# Source files
+src/
+examples/
+
+# Config files
+.eslintrc.js
+.gitignore
+jest.config.js
+rollup.config.js
+tsconfig.json
+
+# Development files
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.github/
+
+# Documentation source
+docs/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Package manager
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
